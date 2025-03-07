@@ -4,7 +4,7 @@ Welcome to the BoAmps wiki!
 
 Les branches (reco) : 
 
-* feature/<name> pour les outils
+* feature/<<name>> pour les outils
 
 * model/<name> pour le model 
 
