@@ -12,4 +12,4 @@ Les branches (reco) :
 
 * data/<"name"> pour l’ajout de données au format (exemples)
 
-<name> = Un nom représentatif des modifications de la branche sans espaces
+<"name"> = Un nom représentatif des modifications de la branche sans espaces
