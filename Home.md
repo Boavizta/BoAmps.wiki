@@ -10,6 +10,6 @@ Les branches (reco) :
 
 * docs/<"name"> pour la documentation
 
-* data/<"name"> pour l’ajout de data dans le git
+* data/<"name"> pour l’ajout de données au format (exemples)
 
 <name> = Un nom représentatif des modifications de la branche sans espaces
