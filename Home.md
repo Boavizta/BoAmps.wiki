@@ -6,10 +6,8 @@ Les branches (reco) :
 
 * feature/<"name"> pour les outils
 
-* model/<"name"> pour le model 
+* model/<"name"> pour le modèle 
 
 * docs/<"name"> pour la documentation
-
-* data/<"name"> pour l’ajout de données au format (exemples)
 
 <"name"> = Un nom représentatif des modifications de la branche sans espaces
