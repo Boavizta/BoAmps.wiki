@@ -1,13 +1,14 @@
 Welcome to the BoAmps wiki!
 
-## Comment travailler dans le GitHub
+## How to manage branches in this repository?
 
-Les branches (reco) : 
+* develop: main development branch where all feature branches must be created from and then merged.
+* main: reference branch hosting the latest boamps release
 
-* feature/<"name"> pour les outils
+How to name new branches? 
 
-* model/<"name"> pour le modèle 
-
-* docs/<"name"> pour la documentation
-
-<"name"> = Un nom représentatif des modifications de la branche sans espaces
+* feature/<"name"> for tools
+* model/<"name"> for the model
+* docs/<"name"> for documentation
+* release/<X.Y.Z> (maximum one active release branch at a time)
+<"name"> = A representative name of the branch changes (without spaces)
